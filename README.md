@@ -53,4 +53,4 @@ C++17 or newer. Tested with GCC 13 and Clang 18.
 
 ## License
 
-Do whatever you want with it.
+Use however you would like,  however please email me at contact@nubbinsruz.site to inform me of where it was used, and in what project
